@@ -54,7 +54,7 @@
                   (= kind "update"))]
      (if (and (= name "treesitter")
               upd?)
-         (vim.cmd "TSInstall lua fennel zsh clojure go"))))
+         (vim.cmd "TSInstall lua zsh fennel clojure"))))
 
 (vim.api.nvim_create_autocmd "PackChanged" {:callback tsit-init})
 
@@ -95,6 +95,6 @@
 ((make-setup "fzf-lua") ["border-fused" "skim"])
 
 ;; Languages
-(vim.lsp.enable ["fennel_ls" "clojure_lsp" "gopls"])
+(vim.lsp.enable ["fennel_ls" "clojure_lsp"])
 
 {}

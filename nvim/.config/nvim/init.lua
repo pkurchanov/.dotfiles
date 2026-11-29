@@ -39,7 +39,7 @@ local function tsit_init(ev)
   local kind = ev.data.kind
   local upd_3f = ((kind == "install") or (kind == "update"))
   if ((name == "treesitter") and upd_3f) then
-    return vim.cmd("TSInstall lua fennel zsh clojure go")
+    return vim.cmd("TSInstall lua zsh fennel clojure")
   else
     return nil
   end
@@ -66,5 +66,5 @@ make_setup("mini.surround")()
 make_setup("mini.jump2d")()
 make_setup("mini.icons")()
 make_setup("fzf-lua")({"border-fused", "skim"})
-vim.lsp.enable({"fennel_ls", "clojure_lsp", "gopls"})
+vim.lsp.enable({"fennel_ls", "clojure_lsp"})
 return {}

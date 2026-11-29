@@ -12,8 +12,7 @@ mkdir -p "$XDG_CACHE_HOME/zsh"
 compinit -d "$XDG_CACHE_HOME/zsh/zcompdump-$ZSH_VERSION"
 source "$ZDOTDIR/minimal.zsh"
 
-export GOPATH="$XDG_DATA_HOME/go"
-export PATH="$GOPATH/bin:$PATH"
+
 export MANPAGER="nvim +Man!"
 export EDITOR="nvim"
 
