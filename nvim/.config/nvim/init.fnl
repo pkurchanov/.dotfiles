@@ -17,10 +17,16 @@
                 "<leader>r"
                 "<CMD>restart<CR>"
                 {:desc "Restart Neovim"})
+
 (vim.keymap.set "n"
                 "<leader>pu"
                 #(vim.pack.update)
                 {:desc "Plugin update"})
+(vim.keymap.set "n"
+                "<leader>pv"
+                #(vim.pack.del (icollect [_ v (ipairs (vim.pack.get))]
+                                 (if (not v.active) v.spec.name)))
+                {:desc "Plugin vacuum"})
 
 (λ make-fzf [picker]
   #(vim.cmd (.. "FzfLua " picker)))
@@ -54,7 +60,7 @@
                   (= kind "update"))]
      (if (and (= name "treesitter")
               upd?)
-         (vim.cmd "TSInstall lua zsh fennel clojure"))))
+         (vim.cmd "TSInstall lua zsh fennel clojure scheme"))))
 
 (vim.api.nvim_create_autocmd "PackChanged" {:callback tsit-init})
 
@@ -64,12 +70,12 @@
 
 (vim.pack.add [(gh "Olical/nfnl")
                (gh "Olical/conjure")
-               {:src (gh "gpanders/nvim-parinfer")
-                :name "parinfer"}
                {:src (gh "romus204/tree-sitter-manager.nvim")
                 :name "treesitter"}
                {:src (gh "neovim/nvim-lspconfig")
                 :name "lspconfig"}
+               {:src (gh "julienvincent/nvim-paredit")
+                :name "paredit"}
                {:src (gh "nvim-mini/mini.surround")
                 :name "surround"}
                {:src (gh "nvim-mini/mini.jump2d")
@@ -96,5 +102,8 @@
 
 ;; Languages
 (vim.lsp.enable ["fennel_ls" "clojure_lsp"])
+
+(set vim.g.conjure#client#scheme#stdio#command "gsi -:d-")
+(set vim.g.conjure#client#scheme#stdio#prompt_pattern "\n?> ")
 
 {}
