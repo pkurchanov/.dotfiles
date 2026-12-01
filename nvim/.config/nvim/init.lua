@@ -19,7 +19,7 @@ local function _2_()
   local function _3_()
     local tbl_26_ = {}
     local i_27_ = 0
-    for _, v in ipairs(vim.pack.get()) do
+    for _, v in pairs(vim.pack.get()) do
       local val_28_
       if not v.active then
         val_28_ = v.spec.name
@@ -84,6 +84,7 @@ local function make_setup(plugin)
   return require(plugin).setup
 end
 make_setup("tree-sitter-manager")()
+make_setup("nvim-paredit")()
 make_setup("mini.surround")()
 make_setup("mini.jump2d")()
 make_setup("mini.icons")()

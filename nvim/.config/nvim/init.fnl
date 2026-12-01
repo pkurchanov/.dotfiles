@@ -24,7 +24,7 @@
                 {:desc "Plugin update"})
 (vim.keymap.set "n"
                 "<leader>pv"
-                #(vim.pack.del (icollect [_ v (ipairs (vim.pack.get))]
+                #(vim.pack.del (icollect [_ v (pairs (vim.pack.get))]
                                  (if (not v.active) v.spec.name)))
                 {:desc "Plugin vacuum"})
 
@@ -95,6 +95,7 @@
    (. (require plugin) :setup))
 
 ((make-setup "tree-sitter-manager"))
+((make-setup "nvim-paredit"))
 ((make-setup "mini.surround"))
 ((make-setup "mini.jump2d"))
 ((make-setup "mini.icons"))
