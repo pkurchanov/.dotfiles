@@ -39,7 +39,7 @@ end
 vim.keymap.set("n", "<leader>pv", _2_, {desc = "Plugin vacuum"})
 local function make_fzf(picker)
   if (nil == picker) then
-    _G.error("Missing argument picker on init.fnl:31", 2)
+    _G.error("Missing argument picker on init.fnl:30", 2)
   else
   end
   local function _7_()
@@ -54,14 +54,14 @@ vim.keymap.set("n", "<leader>fg", make_fzf("grep_visual"), {desc = "Find grep"})
 vim.keymap.set("n", "<leader>fd", make_fzf("diagnostics_document"), {desc = "Find diagnostics"})
 local function tsit_init(ev)
   if (nil == ev) then
-    _G.error("Missing argument ev on init.fnl:56", 2)
+    _G.error("Missing argument ev on init.fnl:55", 2)
   else
   end
   local name = ev.data.spec.name
   local kind = ev.data.kind
   local upd_3f = ((kind == "install") or (kind == "update"))
   if ((name == "treesitter") and upd_3f) then
-    return vim.cmd("TSInstall lua zsh fennel clojure scheme")
+    return vim.cmd("TSInstall lua zsh fennel clojure")
   else
     return nil
   end
@@ -69,7 +69,7 @@ end
 vim.api.nvim_create_autocmd("PackChanged", {callback = tsit_init})
 local function gh(repo)
   if (nil == repo) then
-    _G.error("Missing argument repo on init.fnl:68", 2)
+    _G.error("Missing argument repo on init.fnl:67", 2)
   else
   end
   return ("https://github.com/" .. repo)
@@ -78,7 +78,7 @@ vim.pack.add({gh("Olical/nfnl"), gh("Olical/conjure"), {src = gh("romus204/tree-
 vim.cmd.colorscheme("catppuccin-mocha")
 local function make_setup(plugin)
   if (nil == plugin) then
-    _G.error("Missing argument plugin on init.fnl:94", 2)
+    _G.error("Missing argument plugin on init.fnl:93", 2)
   else
   end
   return require(plugin).setup
@@ -90,6 +90,4 @@ make_setup("mini.jump2d")()
 make_setup("mini.icons")()
 make_setup("fzf-lua")({"border-fused", "skim"})
 vim.lsp.enable({"fennel_ls", "clojure_lsp"})
-vim.g["conjure#client#scheme#stdio#command"] = "gsi -:d-"
-vim.g["conjure#client#scheme#stdio#prompt_pattern"] = "\n?> "
 return {}

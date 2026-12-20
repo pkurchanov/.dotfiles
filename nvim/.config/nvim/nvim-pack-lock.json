@@ -1,43 +1,43 @@
 {
   "plugins": {
     "catppuccin": {
-      "rev": "edefef779ab08ce1a4a404713e3012b0d202bd35",
+      "rev": "df22a7035ee14966a4d3ed0af104d302d3c73a30",
       "src": "https://github.com/catppuccin/nvim"
     },
     "conjure": {
-      "rev": "b23c76a8c874fe7ac5ad95255efc66173b049088",
+      "rev": "f01c94468247439b6b1067560a9a3e19e96e06d5",
       "src": "https://github.com/Olical/conjure"
     },
     "fzf": {
-      "rev": "d648fe1c6fb62a27fda0247313e94ae536843e9b",
+      "rev": "eabc3960f3b6748f4d799ab7d5774538b5150f4c",
       "src": "https://github.com/ibhagwan/fzf-lua"
     },
     "icons": {
-      "rev": "eab3e692d796d78ea6ffc978d8a380ff26fcf4e3",
+      "rev": "5d58117d176c133f4cb5585ec8cb3450881c89a0",
       "src": "https://github.com/nvim-mini/mini.icons"
     },
     "jump2d": {
-      "rev": "ed384d79a9433cb784d2240262e8a3efa9fc93b1",
+      "rev": "f9a6b414b662c02d599774ea3b4b49cdb1d95aa5",
       "src": "https://github.com/nvim-mini/mini.jump2d"
     },
     "lspconfig": {
-      "rev": "993d048db0d83d8e8ba3f9cb376456321acdcce3",
+      "rev": "6658acf2ccc5234cc779207df69e0c82abb6b5f4",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nfnl": {
       "rev": "7a4ba217167fee57e9bf175405636ced49aa9f83",
       "src": "https://github.com/Olical/nfnl"
     },
-    "parinfer": {
-      "rev": "3968e669d9f02589aa311d33cb475b16b27c5fbb",
-      "src": "https://github.com/gpanders/nvim-parinfer"
+    "paredit": {
+      "rev": "b6ba636874a3115d944e35746444724240568aca",
+      "src": "https://github.com/julienvincent/nvim-paredit"
     },
     "surround": {
-      "rev": "5357f00aca51a3b43e7775901b1ad9699f8c2678",
+      "rev": "77f376bdebb3440ad13bc40b48062b29bccb7577",
       "src": "https://github.com/nvim-mini/mini.surround"
     },
     "treesitter": {
-      "rev": "06c90a3af8eb471f4a4ff979d681312284a8583a",
+      "rev": "81d83444d3ad56f613b70510a54313b44963a868",
       "src": "https://github.com/romus204/tree-sitter-manager.nvim"
     },
     "whichkey": {

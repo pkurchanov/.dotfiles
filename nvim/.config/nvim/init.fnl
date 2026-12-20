@@ -17,7 +17,6 @@
                 "<leader>r"
                 "<CMD>restart<CR>"
                 {:desc "Restart Neovim"})
-
 (vim.keymap.set "n"
                 "<leader>pu"
                 #(vim.pack.update)
@@ -60,7 +59,7 @@
                   (= kind "update"))]
      (if (and (= name "treesitter")
               upd?)
-         (vim.cmd "TSInstall lua zsh fennel clojure scheme"))))
+         (vim.cmd "TSInstall lua zsh fennel clojure"))))
 
 (vim.api.nvim_create_autocmd "PackChanged" {:callback tsit-init})
 
@@ -103,8 +102,5 @@
 
 ;; Languages
 (vim.lsp.enable ["fennel_ls" "clojure_lsp"])
-
-(set vim.g.conjure#client#scheme#stdio#command "gsi -:d-")
-(set vim.g.conjure#client#scheme#stdio#prompt_pattern "\n?> ")
 
 {}
