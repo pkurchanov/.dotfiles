@@ -89,6 +89,8 @@
                 :name "fzf"}
                {:src (gh "folke/which-key.nvim")
                 :name "whichkey"}
+               {:src (gh "folke/todo-comments.nvim")
+                :name "todo"}
                {:src (gh "catppuccin/nvim")
                 :name "catppuccin"}])
 
@@ -102,6 +104,7 @@
 ((make-setup "mini.surround"))
 ((make-setup "mini.jump2d"))
 ((make-setup "mini.icons"))
+((make-setup "todo-comments"))
 ((make-setup "fzf-lua") ["border-fused" "skim"])
 
 ;; Languages

@@ -1,7 +1,7 @@
 {
   "plugins": {
     "catppuccin": {
-      "rev": "df22a7035ee14966a4d3ed0af104d302d3c73a30",
+      "rev": "0fc09c2756ba025daca0ade5134665cadd78c5c9",
       "src": "https://github.com/catppuccin/nvim"
     },
     "conjure": {
@@ -13,7 +13,7 @@
       "src": "https://github.com/ibhagwan/fzf-lua"
     },
     "icons": {
-      "rev": "5d58117d176c133f4cb5585ec8cb3450881c89a0",
+      "rev": "a1cd71362cf7dbb60dd9cdcfbd3cda9665b2b4a4",
       "src": "https://github.com/nvim-mini/mini.icons"
     },
     "jump2d": {
@@ -21,7 +21,7 @@
       "src": "https://github.com/nvim-mini/mini.jump2d"
     },
     "lspconfig": {
-      "rev": "6658acf2ccc5234cc779207df69e0c82abb6b5f4",
+      "rev": "f8af3741eff36b4034edcf7f624e461ce3e0d055",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nfnl": {
@@ -35,6 +35,10 @@
     "surround": {
       "rev": "77f376bdebb3440ad13bc40b48062b29bccb7577",
       "src": "https://github.com/nvim-mini/mini.surround"
+    },
+    "todo": {
+      "rev": "31e3c38ce9b29781e4422fc0322eb0a21f4e8668",
+      "src": "https://github.com/folke/todo-comments.nvim"
     },
     "treesitter": {
       "rev": "81d83444d3ad56f613b70510a54313b44963a868",

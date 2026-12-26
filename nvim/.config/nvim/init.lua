@@ -75,11 +75,11 @@ local function gh(repo)
   end
   return ("https://github.com/" .. repo)
 end
-vim.pack.add({gh("Olical/nfnl"), gh("Olical/conjure"), {src = gh("romus204/tree-sitter-manager.nvim"), name = "treesitter"}, {src = gh("neovim/nvim-lspconfig"), name = "lspconfig"}, {src = gh("julienvincent/nvim-paredit"), name = "paredit"}, {src = gh("nvim-mini/mini.surround"), name = "surround"}, {src = gh("nvim-mini/mini.jump2d"), name = "jump2d"}, {src = gh("nvim-mini/mini.icons"), name = "icons"}, {src = gh("ibhagwan/fzf-lua"), name = "fzf"}, {src = gh("folke/which-key.nvim"), name = "whichkey"}, {src = gh("catppuccin/nvim"), name = "catppuccin"}})
+vim.pack.add({gh("Olical/nfnl"), gh("Olical/conjure"), {src = gh("romus204/tree-sitter-manager.nvim"), name = "treesitter"}, {src = gh("neovim/nvim-lspconfig"), name = "lspconfig"}, {src = gh("julienvincent/nvim-paredit"), name = "paredit"}, {src = gh("nvim-mini/mini.surround"), name = "surround"}, {src = gh("nvim-mini/mini.jump2d"), name = "jump2d"}, {src = gh("nvim-mini/mini.icons"), name = "icons"}, {src = gh("ibhagwan/fzf-lua"), name = "fzf"}, {src = gh("folke/which-key.nvim"), name = "whichkey"}, {src = gh("folke/todo-comments.nvim"), name = "todo"}, {src = gh("catppuccin/nvim"), name = "catppuccin"}})
 vim.cmd.colorscheme("catppuccin-mocha")
 local function make_setup(plugin)
   if (nil == plugin) then
-    _G.error("Missing argument plugin on init.fnl:97", 2)
+    _G.error("Missing argument plugin on init.fnl:99", 2)
   else
   end
   return require(plugin).setup
@@ -89,6 +89,7 @@ make_setup("nvim-paredit")()
 make_setup("mini.surround")()
 make_setup("mini.jump2d")()
 make_setup("mini.icons")()
+make_setup("todo-comments")()
 make_setup("fzf-lua")({"border-fused", "skim"})
 vim.lsp.enable({"fennel_ls", "clojure_lsp"})
 return {}
