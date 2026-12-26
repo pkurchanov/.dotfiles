@@ -39,6 +39,10 @@
                 (make-fzf "buffers")
                 {:desc "Find buffers"})
 (vim.keymap.set "n"
+                "<leader>fd"
+                (make-fzf "diagnostics_document")
+                {:desc "Find diagnostics"})
+(vim.keymap.set "n"
                 "<leader>fh"
                 (make-fzf "helptags")
                 {:desc "Find help"})
@@ -47,9 +51,9 @@
                 (make-fzf "grep_visual")
                 {:desc "Find grep"})
 (vim.keymap.set "n"
-                "<leader>fd"
-                (make-fzf "diagnostics_document")
-                {:desc "Find diagnostics"})
+                "<leader>fk"
+                (make-fzf "keymaps")
+                {:desc "Find keymaps"})
 
 ;; Autocommands
 (λ tsit-init [ev]

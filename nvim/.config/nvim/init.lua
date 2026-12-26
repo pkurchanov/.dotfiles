@@ -49,12 +49,13 @@ local function make_fzf(picker)
 end
 vim.keymap.set("n", "<leader>ff", make_fzf("files"), {desc = "Find files"})
 vim.keymap.set("n", "<leader>fb", make_fzf("buffers"), {desc = "Find buffers"})
+vim.keymap.set("n", "<leader>fd", make_fzf("diagnostics_document"), {desc = "Find diagnostics"})
 vim.keymap.set("n", "<leader>fh", make_fzf("helptags"), {desc = "Find help"})
 vim.keymap.set("n", "<leader>fg", make_fzf("grep_visual"), {desc = "Find grep"})
-vim.keymap.set("n", "<leader>fd", make_fzf("diagnostics_document"), {desc = "Find diagnostics"})
+vim.keymap.set("n", "<leader>fk", make_fzf("keymaps"), {desc = "Find keymaps"})
 local function tsit_init(ev)
   if (nil == ev) then
-    _G.error("Missing argument ev on init.fnl:55", 2)
+    _G.error("Missing argument ev on init.fnl:59", 2)
   else
   end
   local name = ev.data.spec.name
@@ -69,7 +70,7 @@ end
 vim.api.nvim_create_autocmd("PackChanged", {callback = tsit_init})
 local function gh(repo)
   if (nil == repo) then
-    _G.error("Missing argument repo on init.fnl:67", 2)
+    _G.error("Missing argument repo on init.fnl:71", 2)
   else
   end
   return ("https://github.com/" .. repo)
@@ -78,7 +79,7 @@ vim.pack.add({gh("Olical/nfnl"), gh("Olical/conjure"), {src = gh("romus204/tree-
 vim.cmd.colorscheme("catppuccin-mocha")
 local function make_setup(plugin)
   if (nil == plugin) then
-    _G.error("Missing argument plugin on init.fnl:93", 2)
+    _G.error("Missing argument plugin on init.fnl:97", 2)
   else
   end
   return require(plugin).setup
