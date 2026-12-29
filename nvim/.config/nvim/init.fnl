@@ -31,10 +31,6 @@
   #(vim.cmd (.. "FzfLua " picker)))
 
 (vim.keymap.set "n"
-                "<leader>ff"
-                (make-fzf "files")
-                {:desc "Find files"})
-(vim.keymap.set "n"
                 "<leader>fb"
                 (make-fzf "buffers")
                 {:desc "Find buffers"})
@@ -43,13 +39,17 @@
                 (make-fzf "diagnostics_document")
                 {:desc "Find diagnostics"})
 (vim.keymap.set "n"
-                "<leader>fh"
-                (make-fzf "helptags")
-                {:desc "Find help"})
+                "<leader>ff"
+                (make-fzf "files")
+                {:desc "Find files"})
 (vim.keymap.set "n"
                 "<leader>fg"
                 (make-fzf "grep_visual")
                 {:desc "Find grep"})
+(vim.keymap.set "n"
+                "<leader>fh"
+                (make-fzf "helptags")
+                {:desc "Find help"})
 (vim.keymap.set "n"
                 "<leader>fk"
                 (make-fzf "keymaps")
@@ -73,6 +73,7 @@
 
 (vim.pack.add [(gh "Olical/nfnl")
                (gh "Olical/conjure")
+               (gh "lewis6991/gitsigns.nvim")
                {:src (gh "romus204/tree-sitter-manager.nvim")
                 :name "treesitter"}
                {:src (gh "neovim/nvim-lspconfig")
