@@ -55,29 +55,18 @@
                 (make-fzf "keymaps")
                 {:desc "Find keymaps"})
 
-;; Autocommands
-(λ tsit-init [ev]
-   (let [name ev.data.spec.name
-         kind ev.data.kind
-         upd? (or (= kind "install")
-                  (= kind "update"))]
-     (if (and (= name "treesitter")
-              upd?)
-         (vim.cmd "TSInstall lua zsh fennel clojure"))))
-
-(vim.api.nvim_create_autocmd "PackChanged" {:callback tsit-init})
-
 ;; Plugins
 (λ gh [repo]
    (.. "https://github.com/" repo))
 
 (vim.pack.add [(gh "Olical/nfnl")
                (gh "Olical/conjure")
-               (gh "lewis6991/gitsigns.nvim")
                {:src (gh "romus204/tree-sitter-manager.nvim")
                 :name "treesitter"}
                {:src (gh "neovim/nvim-lspconfig")
                 :name "lspconfig"}
+               {:src (gh "lewis6991/gitsigns.nvim")
+	        :name "git"}
                {:src (gh "julienvincent/nvim-paredit")
                 :name "paredit"}
                {:src (gh "nvim-mini/mini.surround")
