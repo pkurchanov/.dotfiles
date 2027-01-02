@@ -9,7 +9,7 @@
       "src": "https://github.com/Olical/conjure"
     },
     "fzf": {
-      "rev": "14d424a8b8a1deae8fa85f2c19c75a01a09b9cb8",
+      "rev": "1811a714f11a35071abefdcdc5960b49ad12172c",
       "src": "https://github.com/ibhagwan/fzf-lua"
     },
     "git": {
@@ -25,8 +25,12 @@
       "src": "https://github.com/nvim-mini/mini.jump2d"
     },
     "lspconfig": {
-      "rev": "37967137030908f63fe654affe22d71cd2abf7d1",
+      "rev": "82a7c21e36349252857e12188f991c0316d1fa9e",
       "src": "https://github.com/neovim/nvim-lspconfig"
+    },
+    "matchup": {
+      "rev": "0106b1afd4a2f7e1098037b5ceb161bab7471088",
+      "src": "https://github.com/andymass/vim-matchup"
     },
     "nfnl": {
       "rev": "7a4ba217167fee57e9bf175405636ced49aa9f83",

@@ -50,10 +50,6 @@
                 "<leader>fh"
                 (make-fzf "helptags")
                 {:desc "Find help"})
-(vim.keymap.set "n"
-                "<leader>fk"
-                (make-fzf "keymaps")
-                {:desc "Find keymaps"})
 
 ;; Plugins
 (λ gh [repo]
@@ -67,6 +63,8 @@
                 :name "lspconfig"}
                {:src (gh "lewis6991/gitsigns.nvim")
 	        :name "git"}
+               {:src (gh "andymass/vim-matchup")
+                :name "matchup"}
                {:src (gh "julienvincent/nvim-paredit")
                 :name "paredit"}
                {:src (gh "nvim-mini/mini.surround")
