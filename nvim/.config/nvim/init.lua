@@ -52,9 +52,10 @@ vim.keymap.set("n", "<leader>fd", make_fzf("diagnostics_document"), {desc = "Fin
 vim.keymap.set("n", "<leader>ff", make_fzf("files"), {desc = "Find files"})
 vim.keymap.set("n", "<leader>fg", make_fzf("grep_visual"), {desc = "Find grep"})
 vim.keymap.set("n", "<leader>fh", make_fzf("helptags"), {desc = "Find help"})
+vim.keymap.set("n", "<leader>fs", make_fzf("lsp_workspace_symbols"), {desc = "Find symbols"})
 local function gh(repo)
   if (nil == repo) then
-    _G.error("Missing argument repo on init.fnl:55", 2)
+    _G.error("Missing argument repo on init.fnl:59", 2)
   else
   end
   return ("https://github.com/" .. repo)
@@ -63,7 +64,7 @@ vim.pack.add({gh("Olical/nfnl"), gh("Olical/conjure"), {src = gh("romus204/tree-
 vim.cmd.colorscheme("catppuccin-mocha")
 local function make_setup(plugin)
   if (nil == plugin) then
-    _G.error("Missing argument plugin on init.fnl:87", 2)
+    _G.error("Missing argument plugin on init.fnl:91", 2)
   else
   end
   return require(plugin).setup

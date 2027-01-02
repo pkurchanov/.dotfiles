@@ -50,6 +50,10 @@
                 "<leader>fh"
                 (make-fzf "helptags")
                 {:desc "Find help"})
+(vim.keymap.set "n"
+                "<leader>fs"
+                (make-fzf "lsp_workspace_symbols")
+                {:desc "Find symbols"})
 
 ;; Plugins
 (λ gh [repo]
